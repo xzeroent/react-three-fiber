@@ -15,4 +15,4 @@ module.exports = {
   verbose: false,
   testTimeout: 30000,
   setupFilesAfterEnv: ['<rootDir>/packages/shared/setupTests.ts', '<rootDir>/packages/fiber/tests/setupTests.ts'],
-}
+};
