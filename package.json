@@ -25,9 +25,9 @@
   "scripts": {
     "changeset:add": "changeset add",
     "postinstall": "preconstruct dev",
-    "build": "node init && preconstruct build",
+    "build": "preconstruct build",
     "examples": "yarn workspace example dev",
-    "dev": "node init && preconstruct dev",
+    "dev": "preconstruct dev",
     "prepare": "husky install",
     "eslint": "eslint packages/**/src/**/*.{ts,tsx}",
     "eslint:fix": "yarn run eslint --fix",
